@@ -2,6 +2,8 @@
 
 Marek Denko (Amazing artist) - https://marekdenko.net/
 
+Lighting Challenges and scenes - https://www.3drender.com/challenges/
+
 ## Grafana + ELK
 
 Docker Compose - https://gist.github.com/winggundamth/6b3b12572ec32ce3a46d4d03c65570b8
@@ -50,6 +52,8 @@ LuaXML Parser - https://github.com/michal-h21/LuaXML
 Tween for Lua/Luajit - https://github.com/kikito/tween.lua
 
 OpenRestys version of Luajit - https://github.com/openresty/luajit2
+
+3D Renderer that could work on backends of Luajit or Defold - https://xelatihy.github.io/yocto-gl/
 
 ## Luvit 
 
