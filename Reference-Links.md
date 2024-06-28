@@ -29,6 +29,10 @@ Video Player - https://github.com/defold/extension-videoplayer-native
 
 HTML Parser for Defold or Luajit? - https://github.com/msva/lua-htmlparser
 
+Camera Control - https://github.com/britzl/defold-orthographic 
+
+Examples - https://github.com/defold/defold-examples  (including the fish one from Defolds front page).
+
 
 ## Luajit
 
