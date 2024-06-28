@@ -8,6 +8,7 @@ https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban
 
 Judge IDE which runs many languages - https://github.com/judge0/ide
 
+VLang. A very small language (like lua) with similar capabilities - https://github.com/vlang/v
 
 ## Modelling tools 
 
