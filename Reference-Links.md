@@ -109,6 +109,40 @@ DOTS - https://unity.com/dots?_ga=2.133239494.979082795.1578264937-875740779.157
 
 Traffic Modelling - https://github.com/mchrbn/unity-traffic-simulation
 
+https://bitbucket.org/alexzzzz/procedural-shapes-for-unity
+
+https://watersimulation.tumblr.com/post/115928250077/scrolling-normal-maps
+
+https://github.com/ludwigpe/WaterSimulation
+
+https://github.com/i-saint/RaymarchingOnUnity5
+
+https://github.com/mattatz/unity-volume-rendering
+
+https://github.com/michidk/Unity-Script-Collection
+
+https://github.com/YadiraF/PRNet
+
+https://github.com/patrikhuber/4dface
+
+https://github.com/patrikhuber/eos
+
+https://github.com/mcgredonps/open-dis
+
+https://github.com/spatialillusions/milsymbol
+
+https://github.com/cfenollosa/os-tutorial
+
+https://github.com/zziz/pwc
+
+https://github.com/ValveSoftware/Proton
+
+https://github.com/google/dopamine
+
+https://github.com/philipperemy/yolo-9000
+
+https://github.com/30-seconds/30-seconds-of-code
+
 ## Modelling 
 
 Octave tools Docker - https://hub.docker.com/r/schickling/octave/
