@@ -26,6 +26,8 @@ Node Graph Editing in HTML - https://github.com/Keavon/Materialism
 
 ## Defold 
 
+Britzl Examples - https://github.com/britzl/publicexamples
+
 Video Player - https://github.com/defold/extension-videoplayer-native
 
 HTML Parser for Defold or Luajit? - https://github.com/msva/lua-htmlparser
