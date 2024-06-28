@@ -1,4 +1,4 @@
-# Byte3D
+### Byte3D
 
 Byt3D has a _tun_ of things I can publish for Defold. Things like:
 
@@ -9,7 +9,7 @@ Byt3D has a _tun_ of things I can publish for Defold. Things like:
 
 Worth making a bunch of repos and submitting them.
 
-**Ideas:**
+### Ideas:
 
 - Modules as small lua executables – has to be luvit, because it has networking built in.
 - Or… maybe Defold? What a nice way to do FBP? Need to check if Defold can disable its gfx output.
