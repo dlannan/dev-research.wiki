@@ -36,6 +36,8 @@ ThreeJS Capture lib - https://github.com/jbaicoianu/threecap
 
 Awesome Defold Links - https://github.com/defold/awesome-defold
 
+Shader Toy shaders in Defold - https://github.com/defold/sample-shadertoy
+
 Nuklear Gui Rendering lib - https://github.com/vurtun/nuklear  (I made a Defold extension for this)
 
 Britzl Examples - https://github.com/britzl/publicexamples
