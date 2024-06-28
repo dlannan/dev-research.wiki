@@ -16,5 +16,9 @@ JS Runtime - https://duktape.org/
 
 Video Player - https://github.com/defold/extension-videoplayer-native
 
+## Luvit 
+
+Luvit addon which can use http gets - https://www.npmjs.com/package/luvit-zed/v/0.0.8-h
+
 Visual Code Editor - https://defold.com/assets/defoldapiforvisualstudiocode/
 
