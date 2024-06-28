@@ -16,6 +16,9 @@ JS Runtime - https://duktape.org/
 
 Video Player - https://github.com/defold/extension-videoplayer-native
 
+HTML Parser for Defold or Luajit? - https://github.com/msva/lua-htmlparser
+
+
 ## Luajit
 
 LuaXML Parser - https://github.com/michal-h21/LuaXML
