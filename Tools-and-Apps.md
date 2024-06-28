@@ -8,6 +8,10 @@ https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban
 
 Judge IDE which runs many languages - https://github.com/judge0/ide
 
+Online compiler - https://github.com/shawon100/Online-Compiler
+
+Another Online compiler - https://arnemertz.github.io/online-compilers/
+
 VLang. A very small language (like lua) with similar capabilities - https://github.com/vlang/v
 
 ## Modelling tools 
