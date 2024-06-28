@@ -76,6 +76,8 @@ J Paul Morrison - https://github.com/jpaulm/drawfbp
 
 J Paul Morrison - https://jpaulm.github.io/fbp/software.html#CppFBP
 
+Discussions about FPB - https://groups.google.com/forum/#!topic/flow-based-programming/Cz3HZtVx22s
+
 ## Mapping
 
 https://github.com/jumpinjackie/vscode-map-preview  
