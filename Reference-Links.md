@@ -30,6 +30,8 @@ Node Graph Editing in HTML - https://github.com/Keavon/Materialism
 - Need to support: Color, Material type, Accurate cross spectrum reflectance
 - This could simplify the whole process and allow customers to develop their own.
 
+ThreeJS Capture lib - https://github.com/jbaicoianu/threecap
+
 ## Defold 
 
 Britzl Examples - https://github.com/britzl/publicexamples
