@@ -11,11 +11,9 @@ Docker - https://github.com/monta92/docker-ELK-and-Grafana
 
 JS Runtime - https://duktape.org/
 
-Headless Chrome
-https://hub.docker.com/r/justinribeiro/chrome-headless/ 
-Should probably be using this on the server (spin up multiple if needed)
+Headless Chrome - https://hub.docker.com/r/justinribeiro/chrome-headless/ 
 
-https://developers.google.com/web/updates/2017/04/headless-chrome
+Should probably be using this on the server (spin up multiple if needed) - https://developers.google.com/web/updates/2017/04/headless-chrome
 
 JSCapture - https://github.com/rgrams/rendercam
 
