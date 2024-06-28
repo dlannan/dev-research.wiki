@@ -35,3 +35,9 @@ Will use for:
 - Building server side simulators (models etc)
 - Client side interfaces for multiple platforms
 - Tools for managing the assets in the system
+
+## Networking 
+
+Automated ettercap TCP/IP Hijacking tool - https://github.com/r00t-3xp10it/morpheus
+
+Docker frontend tool for managing dockers - https://github.com/jesseduffield/lazydocker
