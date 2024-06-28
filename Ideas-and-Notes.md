@@ -11,8 +11,7 @@ Worth making a bunch of repos and submitting them.
 
 **Ideas:**
 
-Modules as small lua executables – has to be luvit, because it has networking built in.
-
-Or… maybe Defold? What a nice way to do FBP? Need to check if Defold can disable its gfx output.
+- Modules as small lua executables – has to be luvit, because it has networking built in.
+- Or… maybe Defold? What a nice way to do FBP? Need to check if Defold can disable its gfx output.
 
 This is _very_ promising for sim systems.
