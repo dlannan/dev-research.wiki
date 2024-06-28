@@ -1,3 +1,9 @@
+## Amiga
+
+https://jonlennartaasenden.wordpress.com/2018/04/19/the-amiga-arm-project/#comment-2838
+
+http://www.masonicons.info/2.html
+
 ## Art 
 
 Marek Denko (Amazing artist) - https://marekdenko.net/
