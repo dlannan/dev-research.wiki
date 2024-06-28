@@ -56,6 +56,8 @@ VSCode 3D Viewer - https://marketplace.visualstudio.com/items?itemName=slevesque
 
 Project Management tool - https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager
 
+Browser Preview Tool - https://github.com/auchenberg/vscode-browser-preview
+
 ## FBP
 
 https://code.visualstudio.com/api/language-extensions/language-configuration-guide
