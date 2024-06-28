@@ -1,3 +1,7 @@
+## Art 
+
+Marek Denko (Amazing artist) - https://marekdenko.net/
+
 ## Grafana + ELK
 
 Docker Compose - https://gist.github.com/winggundamth/6b3b12572ec32ce3a46d4d03c65570b8
