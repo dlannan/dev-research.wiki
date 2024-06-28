@@ -61,6 +61,8 @@ Use this to make a node diagram.
 
 Or, have an editor page like previous.
 
+Good FBP Example lib in JS - https://github.com/retejs/rete
+
 ## Mapping
 
 https://github.com/jumpinjackie/vscode-map-preview  
