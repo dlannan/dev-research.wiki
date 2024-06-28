@@ -11,6 +11,13 @@ Docker - https://github.com/monta92/docker-ELK-and-Grafana
 
 JS Runtime - https://duktape.org/
 
+Headless Chrome
+https://hub.docker.com/r/justinribeiro/chrome-headless/ 
+Should probably be using this on the server (spin up multiple if needed)
+
+https://developers.google.com/web/updates/2017/04/headless-chrome
+
+JSCapture - https://github.com/rgrams/rendercam
 
 ## Defold 
 
@@ -23,9 +30,34 @@ HTML Parser for Defold or Luajit? - https://github.com/msva/lua-htmlparser
 
 LuaXML Parser - https://github.com/michal-h21/LuaXML
 
+
 ## Luvit 
 
 Luvit addon which can use http gets - https://www.npmjs.com/package/luvit-zed/v/0.0.8-h
 
 Visual Code Editor - https://defold.com/assets/defoldapiforvisualstudiocode/
+
+## VSCode
+
+Task management in VSCode - https://github.com/Alexodes/Taskboard 
+
+https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban 
+
+VSCode 3D Viewer - https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer 
+
+## FBP
+
+https://code.visualstudio.com/api/language-extensions/language-configuration-guide
+
+Use this to make a node diagram.
+
+Or, have an editor page like previous.
+
+## Mapping
+
+https://github.com/jumpinjackie/vscode-map-preview  
+
+## Unity3D 
+
+DOTS - https://blogs.unity3d.com/2019/04/16/introducing-unity-2019-1/  
 
