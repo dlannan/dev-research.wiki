@@ -41,6 +41,8 @@ Examples - https://github.com/defold/defold-examples  (including the fish one fr
 
 LuaXML Parser - https://github.com/michal-h21/LuaXML
 
+Tween for Lua/Luajit - https://github.com/kikito/tween.lua
+
 
 ## Luvit 
 
