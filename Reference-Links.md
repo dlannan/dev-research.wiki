@@ -16,6 +16,10 @@ JS Runtime - https://duktape.org/
 
 Video Player - https://github.com/defold/extension-videoplayer-native
 
+## Luajit
+
+LuaXML Parser - https://github.com/michal-h21/LuaXML
+
 ## Luvit 
 
 Luvit addon which can use http gets - https://www.npmjs.com/package/luvit-zed/v/0.0.8-h
