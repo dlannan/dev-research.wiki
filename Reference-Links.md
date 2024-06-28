@@ -6,6 +6,7 @@ Docker - https://github.com/d-n-ust/docker-elk-grafana
 
 Docker - https://github.com/monta92/docker-ELK-and-Grafana
 
+ELK Stack - https://github.com/derekahn/elk-stack
 
 ## HTML Browser or Electron Equivalent
 
