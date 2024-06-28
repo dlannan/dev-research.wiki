@@ -45,6 +45,7 @@ LuaXML Parser - https://github.com/michal-h21/LuaXML
 
 Tween for Lua/Luajit - https://github.com/kikito/tween.lua
 
+OpenRestys version of Luajit - https://github.com/openresty/luajit2
 
 ## Luvit 
 
