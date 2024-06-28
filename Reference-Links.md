@@ -34,6 +34,8 @@ ThreeJS Capture lib - https://github.com/jbaicoianu/threecap
 
 ## Defold 
 
+Nuklear Gui Rendering lib - https://github.com/vurtun/nuklear  (I made a Defold extension for this)
+
 Britzl Examples - https://github.com/britzl/publicexamples
 
 Video Player - https://github.com/defold/extension-videoplayer-native
