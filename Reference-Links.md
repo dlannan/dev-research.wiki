@@ -54,6 +54,8 @@ https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban
 
 VSCode 3D Viewer - https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer 
 
+Project Management tool - https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager
+
 ## FBP
 
 https://code.visualstudio.com/api/language-extensions/language-configuration-guide
