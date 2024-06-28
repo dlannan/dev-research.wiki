@@ -17,6 +17,12 @@ Should probably be using this on the server (spin up multiple if needed) - https
 
 JSCapture - https://github.com/rgrams/rendercam
 
+Node Graph Editing in HTML - https://github.com/Keavon/Materialism
+
+- Use this to be able to generate accurate BRDF library of materials for surfaces.
+- Need to support: Color, Material type, Accurate cross spectrum reflectance
+- This could simplify the whole process and allow customers to develop their own.
+
 ## Defold 
 
 Video Player - https://github.com/defold/extension-videoplayer-native
