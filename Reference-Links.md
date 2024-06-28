@@ -72,7 +72,9 @@ Or, have an editor page like previous.
 
 Good FBP Example lib in JS - https://github.com/retejs/rete
 
-Paul Morrison - https://github.com/jpaulm/drawfbp
+J Paul Morrison - https://github.com/jpaulm/drawfbp
+
+J Paul Morrison - https://jpaulm.github.io/fbp/software.html#CppFBP
 
 ## Mapping
 
