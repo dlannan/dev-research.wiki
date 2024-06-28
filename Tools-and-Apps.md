@@ -23,3 +23,15 @@ Octave online server - https://github.com/octave-online/octave-online-server
 ## Linux 
 
 Termux Linux emulator for android - https://termux.dev/en/
+
+## Defold 
+
+Bob the builder - https://defold.com/manuals/bob/
+
+Download github repos of Defold – this is an important app.
+
+Will use for:
+
+- Building server side simulators (models etc)
+- Client side interfaces for multiple platforms
+- Tools for managing the assets in the system
