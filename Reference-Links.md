@@ -28,6 +28,8 @@ GPU Instanced Anim - https://github.com/piti6/UnityGpuInstancedAnimation
 
 GPU Gems 3 - https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-2-animated-crowd-rendering
 
+Two Bone IK - https://theorangeduck.com/page/simple-two-joint
+
 ## Blender 
 
 Blender Addons - https://github.com/sambler/myblenderaddons
