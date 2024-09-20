@@ -26,6 +26,10 @@ Ozz Animation - https://guillaumeblanc.github.io/ozz-animation/
 
 GPU Instanced Anim - https://github.com/piti6/UnityGpuInstancedAnimation
 
+## Blender 
+
+Blender Addons - https://github.com/sambler/myblenderaddons
+
 ## Grafana + ELK
 
 Docker Compose - https://gist.github.com/winggundamth/6b3b12572ec32ce3a46d4d03c65570b8
