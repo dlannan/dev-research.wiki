@@ -66,6 +66,8 @@ ThreeJS Capture lib - https://github.com/jbaicoianu/threecap
 
 ## Defold 
 
+tinygltf - https://github.com/syoyo/tinygltf - Lib used in runtime 3d loading Defold apps like Flix
+
 Awesome Defold Links - https://github.com/defold/awesome-defold
 
 Shader Toy shaders in Defold - https://github.com/defold/sample-shadertoy
