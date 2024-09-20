@@ -4,11 +4,27 @@ https://jonlennartaasenden.wordpress.com/2018/04/19/the-amiga-arm-project/#comme
 
 http://www.masonicons.info/2.html
 
+Aminet - https://aminet.net/ - still alive after all these years
+
+Aminet Ftp - https://ftp.fau.de/aminet/
+
+WHload - https://www.whdownload.com/index.php
+
+Laser Tank Mouse - https://www.commodore.gen.tr/forum/index.php?topic=14749.msg182994#msg182994
+
 ## Art 
+
+3D Cars Amazing - https://sketchfab.com/DanielZhabotinsky/models
 
 Marek Denko (Amazing artist) - https://marekdenko.net/
 
 Lighting Challenges and scenes - https://www.3drender.com/challenges/
+
+## Animation
+
+Ozz Animation - https://guillaumeblanc.github.io/ozz-animation/
+
+GPU Instanced Anim - https://github.com/piti6/UnityGpuInstancedAnimation
 
 ## Grafana + ELK
 
@@ -17,6 +33,8 @@ Docker Compose - https://gist.github.com/winggundamth/6b3b12572ec32ce3a46d4d03c6
 Docker - https://github.com/d-n-ust/docker-elk-grafana
 
 Docker - https://github.com/monta92/docker-ELK-and-Grafana
+
+Clickhouse DB - https://github.com/artpaul/clickhouse-cpp  (ultra fast db)
 
 ELK Stack - https://github.com/derekahn/elk-stack
 
@@ -56,6 +74,7 @@ Camera Control - https://github.com/britzl/defold-orthographic
 
 Examples - https://github.com/defold/defold-examples  (including the fish one from Defolds front page).
 
+Natural Earth (for f18 maps) - https://www.naturalearthdata.com/downloads/
 
 ## Luajit
 
@@ -64,6 +83,8 @@ Original Luajit - https://github.com/LuaJIT/LuaJIT
 LuaXML Parser - https://github.com/michal-h21/LuaXML
 
 Tween for Lua/Luajit - https://github.com/kikito/tween.lua
+
+luaproc - https://github.com/askyrme/luaproc - Multiproc for luajit via ffi
 
 OpenRestys version of Luajit - https://github.com/openresty/luajit2
 
@@ -74,6 +95,14 @@ OpenRestys version of Luajit - https://github.com/openresty/luajit2
 Luvit addon which can use http gets - https://www.npmjs.com/package/luvit-zed/v/0.0.8-h
 
 Visual Code Editor - https://defold.com/assets/defoldapiforvisualstudiocode/
+
+## Lua
+
+Lua-users.org - http://lua-users.org/
+
+Math Lib - https://github.com/excessive/cpml
+
+WikedEngine - https://github.com/dlannan/WickedEngine - lua based engine
 
 ## VSCode
 
@@ -96,6 +125,8 @@ Use this to make a node diagram.
 Or, have an editor page like previous.
 
 Good FBP Example lib in JS - https://github.com/retejs/rete
+
+Concepts - https://jpaulm.github.io/fbp/concepts.html
 
 J Paul Morrison - https://github.com/jpaulm/drawfbp
 
